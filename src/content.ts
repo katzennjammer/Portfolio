@@ -140,11 +140,11 @@ export const projects: Project[] = [
     ],
     palette: ["#2f6b4f", "#cfe8a9"],
     image: "/work/baylo.webp",
-    imageAlt: "Baylo home feed",
+    imageAlt: "Baylo home with the scrapbook-style greeting",
     device: "phones",
     extraImages: [
       { src: "/work/baylo-hubs.webp", alt: "Baylo safe meetup hubs map" },
-      { src: "/work/baylo-trades.webp", alt: "Baylo trades in progress" },
+      { src: "/work/baylo-trades.webp", alt: "Baylo trades with offers and meetups" },
     ],
   },
   {
